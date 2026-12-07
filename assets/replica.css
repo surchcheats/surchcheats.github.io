@@ -1,0 +1,42 @@
+.sd-site-header .sd-mobile-nav[hidden],
+.sd-category-viewer .sd-cv-features[hidden] {
+    display: none;
+}
+.sd-site-header { border-top: 3px solid #ef82c2; }
+.sd-category-page :is(#preview, #controls, #faq) { scroll-margin-top: 86px; }
+.sd-category-page .rr-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+    padding-block: 36px;
+}
+.rr-footer nav { display: flex; gap: 20px; align-items: center; }
+.rr-footer nav a { color: #ddbed0; font-size: 14px; }
+.model-placeholder, .preview-drawing, .sd-cv-canvas > canvas {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.model-placeholder, .preview-drawing {
+    pointer-events: none;
+}
+.preview-drawing {
+    z-index: 1;
+    overflow: visible;
+}
+.preview-drawing :is(path, rect) {
+    fill: none;
+    vector-effect: non-scaling-stroke;
+}
+.sd-cv-frame .model-placeholder[hidden] {
+    display: none;
+}
+.sd-cv-canvas { width: 102%; }
+.sd-cv-try:focus-visible, .sd-cv-node :focus-visible {
+    outline: 2px solid #ffc1e3;
+    outline-offset: 3px;
+}
